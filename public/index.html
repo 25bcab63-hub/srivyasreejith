@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>My Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>Hi, I'm Srivya Sreejith 👋</h1>
+        <p>Web Developer | Student | Tech Enthusiast</p>
+        <button onclick="showMessage()">Click Me</button>
+    </header>
+
+    <section class="about">
+        <h2>About Me</h2>
+        <p>
+            Hi I am a BCA first year student with a strong interest in computer science and technology.
+            I am passionate about learning programming and developing new technical skills and enjoy exploring
+            web development and improving myself everyday. My goal is to become a skilled software professional
+            in the future.
+        </p>
+    </section>
+
+    <section class="skills">
+        <h2>My Skills</h2>
+        <ul>
+            <li>HTML</li>
+            <li>CSS</li>
+            <li>JavaScript</li>
+            <li>Python</li>
+        </ul>
+    </section>
+
+    <section class="projects">
+        <h2>My Projects</h2>
+
+        <div class="project-card">
+            <h3>Portfolio Website</h3>
+            <p>A personal website to showcase my work.</p>
+        </div>
+
+        <div class="project-card">
+            <h3>Student Management System</h3>
+            <p>A simple system using Python.</p>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact">
+        <div class="contact-container">
+            <h2>Contact Me</h2>
+
+            <!-- No Formspree, no action -->
+            <form id="contact-form">
+
+                <div class="input-group">
+                    <label>Your Name</label>
+                    <input type="text" name="name" required>
+                </div>
+
+                <div class="input-group">
+                    <label>Your Email</label>
+                    <input type="email" name="email" required>
+                </div>
+
+                <div class="input-group">
+                    <label>Your Message</label>
+                    <textarea name="message" rows="5" required></textarea>
+                </div>
+
+                <button type="submit" id="submit-btn">Send Message</button>
+
+                <p id="form-status"></p>
+
+            </form>
+        </div>
+    </section>
+
+    <footer>
+        <p>© 2026 Srivya. All Rights Reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
